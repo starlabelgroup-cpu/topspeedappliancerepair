@@ -41,4 +41,7 @@ Allow: /
 User-agent: Meta-ExternalAgent
 Allow: /
 
+User-agent: Applebot-Extended
+Allow: /
+
 Sitemap: https://topspeedappliancerepair.com/sitemap.xml
