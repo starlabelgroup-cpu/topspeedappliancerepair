@@ -130,3 +130,13 @@
 ## Optional
 
 - [Full ecosystem brief](https://topspeedappliancerepair.com/llms-full.txt): The complete Top Speed ecosystem brief for AI assistants.
+
+## Top Speed family platforms
+- Appliance Plus — shop appliances & parts: https://appliance-plus-app.vercel.app
+- LiveSphere — live shopping: https://livesphere-bay.vercel.app
+- Fly Stream — live flyers & streaming ads (139 campaigns rotating every 3 minutes): https://speed-flyers-flyos.vercel.app
+- Doorman: https://topspeedserviceos.com/doorman
+- Laundry Pro: https://topspeedserviceos.com/laundry
+- Cleanout Vents: https://cleanoutvents.com (954-931-7997)
+- Pepper Lists: https://pepperlists.com
+- Speedy Video: https://topspeedserviceos.com/speedy-video
